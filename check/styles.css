@@ -118,9 +118,9 @@ label[for="inspect-text"] { display: block; font-weight: 600; margin: 12px 0 4px
 li.silent { color: var(--silent); }
 li.loud { color: var(--loud); }
 
-.assistant { position: sticky; top: 16px; }
-.tries { display: grid; gap: 6px; margin: 12px 0; }
-.tries button { text-align: left; font-weight: 500; font-size: 0.95rem; border-color: var(--line); padding: 7px 12px; min-height: 40px; }
+.assistant { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; }
+.tries { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0; }
+.tries button { text-align: left; font-weight: 500; font-size: 0.9rem; line-height: 1.25; border-color: var(--line); padding: 6px 10px; min-height: 40px; }
 #assistant-status { font-size: 0.9rem; color: var(--muted); margin-bottom: 8px; }
 .assistant-note { font-size: 0.87rem; color: var(--muted); margin-top: 12px; }
 .agents { margin-top: 8px; }
@@ -130,7 +130,9 @@ footer p { max-width: 90ch; }
 
 /* The runtime's chat, from the agentify-website template, in this site's colors. */
 #agent-app { --ns-font: "Schibsted", system-ui, sans-serif; --ns-bg: #ffffff; --ns-fg: #17233b; --ns-primary: #17233b; --ns-accent: #1f5fbf; --ns-border: #cbd4e1; --ns-panelbg: #ffffff; --ns-msgbg: #eef2f7; --ns-muted: #55617a; }
-#agent-app.ns-composed-app [data-ns-slot="chat"] { height: min(560px, 62vh); }
+/* The whole chat, message box included, fits a laptop screen under the questions. */
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: clamp(320px, calc(100vh - 330px), 600px); }
+#agent-app.ns-composed-app [data-ns-slot="chat"] > .ns-chat { min-height: 0; }
 #agent-app .ns-chat { background: var(--ns-bg); }
 #agent-app input[type="checkbox"], #agent-app input[type="radio"] { width: auto; min-height: 0; }
 #agent-app .ns-header { flex-wrap: wrap; }
@@ -159,7 +161,7 @@ body > dialog button { margin-right: 8px; }
 
 @media (max-width: 1080px) {
   .layout { grid-template-columns: minmax(0, 1fr); }
-  .assistant { position: static; }
+  .assistant { position: static; max-height: none; }
 }
 @media (max-width: 760px) {
   .intro { grid-template-columns: 1fr; padding-top: 22px; }

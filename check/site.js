@@ -120,10 +120,10 @@ export class AssistantMount {
    * Questions a visitor can send with one press, in the order that tells the story.
    */
   static QUESTIONS = [
-    "Ask Harborstone what they run, then test our client",
-    "What's the smallest fix that works with every version?",
-    "Argue against signing off on this",
-    "Send this setup for review",
+    ["Ask the old plan, then test", "Ask Harborstone what they run, then test our client"],
+    ["Find the smallest fix", "What's the smallest fix that works with every version?"],
+    ["Argue against sign-off", "Argue against signing off on this"],
+    ["Send for review", "Send this setup for review"],
   ];
 
   /**
@@ -131,10 +131,11 @@ export class AssistantMount {
    */
   static offerQuestions() {
     const holder = document.querySelector("#tries");
-    for (const question of AssistantMount.QUESTIONS) {
+    for (const [label, question] of AssistantMount.QUESTIONS) {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = question;
+      button.textContent = label;
+      button.title = question;
       button.addEventListener("click", () => {
         const input = document.querySelector("#ns-input");
         if (!input || input.disabled) return;
