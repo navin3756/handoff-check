@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { reply } from "../shared/scripted-guide.mjs";
+import { normalizePresentation } from "../check/runtime/cruse.js";
 import { HandoffDesk } from "../check/js/handoff-desk.js";
 
 const tool = (name) => ({ type: "function", function: { name } });
@@ -15,6 +16,10 @@ function play(said, { desk = new HandoffDesk(), tools = LEAD, partner = '{"cruse
     if (answer.content !== undefined) return { text: answer.content, called, desk };
     const { name, args } = answer.calls[0];
     called.push(name);
+    if (name === "render_cruse") {
+      const shown = normalizePresentation(args.presentation);
+      assert.ok(shown.presentation && !shown.issues.length, `the runtime would drop this widget: ${shown.issues}`);
+    }
     const run = { website_get_handoff_state: () => desk.getState(), website_compare_versions: () => desk.compareVersions(args), website_find_safe_settings: () => desk.findSafeSettings(args), website_set_partner_version: () => desk.setPartner(args), website_set_client_settings: () => desk.setClient(args), website_run_handoff_test: () => desk.test(), website_submit_for_review: () => desk.submit(args) }[name];
     const content = run ? JSON.stringify({ status: "succeeded", result: run() }) : name === "harborstone_exchange_desk" ? partner : name === "doubt_desk" ? '{"cruse":1,"text":"Strongest objection (breaks with no error): x"}' : "ok";
     messages.push({ role: "assistant", content: "", tool_calls: [{ id: `c${step}`, type: "function", function: { name, arguments: JSON.stringify(args) } }] }, { role: "tool", tool_call_id: `c${step}`, content });

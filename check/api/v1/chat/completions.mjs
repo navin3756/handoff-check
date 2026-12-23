@@ -52,7 +52,7 @@ const testWords = (test) => {
 };
 
 function choices(id, title, options) {
-  return call("render_cruse", { version: 1, components: [{ id, kind: "choice", title, options: options.map((option) => ({ title: option, value: option })) }] });
+  return call("render_cruse", { presentation: { version: 1, components: [{ id, kind: "choice", title, options: options.map((option) => ({ title: option, value: option })) }] } });
 }
 
 function intentOf(said) {

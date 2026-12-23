@@ -41,7 +41,7 @@ Never ask for patient records, keys, tokens or passwords.
 Harborstone's assistant runs only after the visitor agrees on a card that shows the first 140 characters of your request, so keep it shorter. Ask about its Bulk Data version and rules, never about people. Call it at most once per visitor message. Its reply is a claim, not proof: say it came from Harborstone, and suggest pasting its CapabilityStatement to confirm. If the reply is empty or starts with "The user declined", "Skipped" or "Error from", it did not answer: say so.
 """,
             "cruse_rules": """
-PRESENTATION: Reply in short Markdown, two to six sentences or a small table. Use render_cruse with {"version":1,"components":[...]} only for a choice of next steps: kind "choice" with options, each with title and value. Give each component a stable id.
+PRESENTATION: Reply in short Markdown, two to six sentences or a small table. Use render_cruse with {"presentation":{"version":1,"components":[...]}} only for a choice of next steps: kind "choice" with options, each with title and value. Give each component a stable id.
 Don't ask the visitor to confirm sending for review: the browser asks when you call the tool.
 """
         }
