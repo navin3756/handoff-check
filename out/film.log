@@ -1,0 +1,24 @@
+mark open .says [60.390625,310.828125,300.078125,191.703125]
+mark open .gap [379.46875,438.53125,368.140625,24]
+mark intro .grid .group [545.53125,393.140625,221.078125,82.609375]
+click ask ^Ask the old {"x":928.109375,"y":105.828125,"inView":true}
+mark ask .ns-consent [845.609375,369.78125,307.6875,189.359375]
+click ask ^Allow {"x":890.3671875,"y":534.046875,"inView":true}
+  chat: "me\" and the client only reads \"error\". It reports zero failures.\nBreaks with no error, provenance. Nobody asked for Provenance, so it isn't sent. The export still completes.\nWhat next?\nFind the smallest fix\nArgue against signing off on this"
+click fix smallest fix {"x":1026.609375,"y":471.546875,"inView":true}
+  chat: "d make this client work with 1.0.0, 3.0.0, 4.0.0. I tried all 54 setups.\n\nLooks for failures in: Both (now: \"error\" only)\nGets Provenance by: Listing it in _type (now: Assuming it's included)\nUse these settings?\nApply these changes and test"
+click apply Apply these {"x":1026.609375,"y":523.15625,"inView":true}
+mark apply .truth [360.46875,105.828125,405.140625,143.703125]
+mark apply .says [60.390625,105.828125,300.078125,143.703125]
+click doubt ^Argue {"x":928.109375,"y":156.828125,"inView":true}
+click review ^Send for review {"x":1125.109375,"y":156.828125,"inView":true}
+click review Send for review {"x":420.2421875,"y":502.5,"inView":true}
+click review Reviewer {"x":1191.0234375,"y":33,"inView":true}
+click review ^Approve {"x":146.4453125,"y":419.921875,"inView":true}
+mark review #review-body .status [59.390625,226.921875,707.21875,24]
+mark review #review-body p [59.390625,226.921875,707.21875,24]
+click file CapabilityStatement {"x":345.8828125,"y":459.875,"inView":true}
+mark file #inspect-result [59.390625,492.875,707.21875,162]
+mark close .says [60.390625,310.828125,300.078125,191.703125]
+mark close .gap [379.46875,438.53125,368.140625,24]
+frames 82

@@ -1,0 +1,503 @@
+{
+ "url": "https://charttransfer.vercel.app/",
+ "beats": [
+  {
+   "name": "open",
+   "steps": [
+    {
+     "frame": "f0000.jpg",
+     "scroll": 0,
+     "marks": [
+      [
+       60.390625,
+       310.828125,
+       300.078125,
+       191.703125
+      ],
+      [
+       379.46875,
+       438.53125,
+       368.140625,
+       24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "intro",
+   "steps": [
+    {
+     "frame": "f0001.jpg",
+     "scroll": 0
+    },
+    {
+     "frame": "f0002.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0003.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0004.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0005.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0006.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0007.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0008.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0009.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0010.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0011.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0012.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0013.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0014.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0015.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0016.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0017.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0018.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0019.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0020.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0021.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0022.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0023.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0024.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0025.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0026.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0027.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0028.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0029.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0030.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0031.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0032.jpg",
+     "scroll": 205,
+     "marks": [
+      [
+       545.53125,
+       393.140625,
+       221.078125,
+       82.609375
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ask",
+   "steps": [
+    {
+     "frame": "f0033.jpg",
+     "scroll": 205,
+     "click": {
+      "x": 928.109375,
+      "y": 105.828125
+     }
+    },
+    {
+     "frame": "f0034.jpg",
+     "scroll": 205,
+     "marks": [
+      [
+       845.609375,
+       369.78125,
+       307.6875,
+       189.359375
+      ]
+     ],
+     "click": {
+      "x": 890.3671875,
+      "y": 534.046875
+     }
+    }
+   ]
+  },
+  {
+   "name": "tested",
+   "steps": [
+    {
+     "frame": "f0035.jpg",
+     "scroll": 205
+    },
+    {
+     "frame": "f0036.jpg",
+     "scroll": 205
+    }
+   ]
+  },
+  {
+   "name": "fix",
+   "steps": [
+    {
+     "frame": "f0037.jpg",
+     "scroll": 205,
+     "click": {
+      "x": 1026.609375,
+      "y": 471.546875
+     }
+    },
+    {
+     "frame": "f0038.jpg",
+     "scroll": 205
+    }
+   ]
+  },
+  {
+   "name": "apply",
+   "steps": [
+    {
+     "frame": "f0039.jpg",
+     "scroll": 205,
+     "click": {
+      "x": 1026.609375,
+      "y": 523.15625
+     }
+    },
+    {
+     "frame": "f0040.jpg",
+     "scroll": 205,
+     "marks": [
+      [
+       360.46875,
+       105.828125,
+       405.140625,
+       143.703125
+      ],
+      [
+       60.390625,
+       105.828125,
+       300.078125,
+       143.703125
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "doubt",
+   "steps": [
+    {
+     "frame": "f0041.jpg",
+     "scroll": 205,
+     "click": {
+      "x": 928.109375,
+      "y": 156.828125
+     }
+    },
+    {
+     "frame": "f0042.jpg",
+     "scroll": 205
+    }
+   ]
+  },
+  {
+   "name": "review",
+   "steps": [
+    {
+     "frame": "f0043.jpg",
+     "scroll": 205,
+     "click": {
+      "x": 1125.109375,
+      "y": 156.828125
+     }
+    },
+    {
+     "frame": "f0044.jpg",
+     "scroll": 205,
+     "click": {
+      "x": 420.2421875,
+      "y": 502.5
+     }
+    },
+    {
+     "frame": "f0045.jpg",
+     "scroll": 0,
+     "click": {
+      "x": 1191.0234375,
+      "y": 33
+     }
+    },
+    {
+     "frame": "f0046.jpg",
+     "scroll": 1300,
+     "click": {
+      "x": 146.4453125,
+      "y": 419.921875
+     }
+    },
+    {
+     "frame": "f0047.jpg",
+     "scroll": 1300,
+     "marks": [
+      [
+       59.390625,
+       226.921875,
+       707.21875,
+       24
+      ],
+      [
+       59.390625,
+       226.921875,
+       707.21875,
+       24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "file",
+   "steps": [
+    {
+     "frame": "f0048.jpg",
+     "scroll": 1300
+    },
+    {
+     "frame": "f0049.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0050.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0051.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0052.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0053.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0054.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0055.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0056.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0057.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0058.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0059.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0060.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0061.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0062.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0063.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0064.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0065.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0066.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0067.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0068.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0069.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0070.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0071.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0072.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0073.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0074.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0075.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0076.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0077.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0078.jpg",
+     "glide": true
+    },
+    {
+     "frame": "f0079.jpg",
+     "scroll": 1598,
+     "click": {
+      "x": 345.8828125,
+      "y": 459.875
+     }
+    },
+    {
+     "frame": "f0080.jpg",
+     "scroll": 1598,
+     "marks": [
+      [
+       59.390625,
+       492.875,
+       707.21875,
+       162
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "close",
+   "steps": [
+    {
+     "frame": "f0081.jpg",
+     "scroll": 0,
+     "marks": [
+      [
+       60.390625,
+       310.828125,
+       300.078125,
+       191.703125
+      ],
+      [
+       379.46875,
+       438.53125,
+       368.140625,
+       24
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
