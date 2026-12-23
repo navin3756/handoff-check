@@ -125,7 +125,7 @@ export class HandoffDesk {
   plan() {
     const objection = this.challenge();
     const lines = [
-      `# Handoff check, setup ${this.version}`, "",
+      `# ChartTransfer record transfer check, setup ${this.version}`, "",
       `Partner: FHIR Bulk Data Access ${this.partner.version} (${this.partner.source})`,
       `Review: ${this.review.status}${this.review.note ? `. ${this.review.note}` : ""}`, "",
       "## Client settings", "", ...AREAS.map((area) => `- ${SETTINGS[area].label}: ${SETTINGS[area].options[this.settings[area]]}`), "",

@@ -1,4 +1,4 @@
-# Handoff Check. tools/build.mjs fills in https://handoff-check-harborstone.vercel.app and writes handoff_check.hocon.
+# ChartTransfer. tools/build.mjs fills in https://harborstone-health-plan.vercel.app and writes handoff_check.hocon.
 {
     "metadata": {
         "description": "Finds where a plan-to-plan FHIR Bulk Data export would lose records without an error, and prepares a tested setup for a person to approve.",
@@ -19,7 +19,7 @@
         "version": 1
     },
     "link_labels": {
-        "https://handoff-check-harborstone.vercel.app/harborstone_exchange_desk": "Harborstone Health Plan"
+        "https://harborstone-health-plan.vercel.app/harborstone_exchange_desk": "Harborstone Health Plan"
     },
     "commondefs": {
         "replacement_strings": {
@@ -78,7 +78,7 @@ How to work:
                 "website_run_handoff_test",
                 "website_submit_for_review",
                 "doubt_desk",
-                "https://handoff-check-harborstone.vercel.app/harborstone_exchange_desk"
+                "https://harborstone-health-plan.vercel.app/harborstone_exchange_desk"
             ]
         },
         {

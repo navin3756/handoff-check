@@ -19,7 +19,7 @@
     }
   ],
   "llm_router": {
-    "base_url": "https://handoff-check-harborstone.vercel.app/api/v1",
+    "base_url": "https://harborstone-health-plan.vercel.app/api/v1",
     "publisher_funded": true,
     "mock": false,
     "byok_router": "https://api.otari.ai/api/v1"

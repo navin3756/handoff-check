@@ -1,4 +1,4 @@
-// What Handoff Check shares with other agent sites: two calculations over HL7's public
+// What ChartTransfer shares with other agent sites: two calculations over HL7's public
 // rules. They read nothing from this page or its visitor, so any site may call them.
 import { HandoffDesk } from "../js/handoff-desk.js";
 import { SCHEMAS } from "../js/action-schemas.js";

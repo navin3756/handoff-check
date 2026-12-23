@@ -177,7 +177,7 @@ class HandoffPage {
   }
 
   download() {
-    const link = el("a", { href: URL.createObjectURL(new Blob([this.desk.plan()], { type: "text/markdown" })), download: `handoff-check-setup-${this.desk.version}.md` });
+    const link = el("a", { href: URL.createObjectURL(new Blob([this.desk.plan()], { type: "text/markdown" })), download: `charttransfer-setup-${this.desk.version}.md` });
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   }

@@ -1,5 +1,5 @@
 {
-  "brand": "Handoff Check",
+  "brand": "ChartTransfer",
   "networks": [
     {
       "name": "handoff_check",
@@ -22,13 +22,13 @@
     }
   ],
   "llm_router": {
-    "base_url": "https://handoff-check-nine.vercel.app/api/v1",
+    "base_url": "https://charttransfer.vercel.app/api/v1",
     "publisher_funded": true,
     "mock": false,
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "https://handoff-check-harborstone.vercel.app"
+    "https://harborstone-health-plan.vercel.app"
   ],
   "peer_policy": {
     "mode": "closed",

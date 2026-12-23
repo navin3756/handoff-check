@@ -40,7 +40,8 @@ select, input[type="text"], textarea { font: inherit; color: var(--ink); backgro
 .small { font-size: 0.9rem; color: var(--muted); }
 
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 14px clamp(16px, 3vw, 40px); background: var(--ink); color: #fff; }
-.mark { font-weight: 800; font-size: 1.15rem; }
+.mark { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.25rem; }
+.logo { width: 30px; height: 30px; }
 .tag { font-size: 0.9rem; color: #c6d2e8; }
 .roles { margin-left: auto; display: flex; }
 .roles button { background: transparent; color: #fff; border-color: #7f8ca3; min-height: 38px; padding: 5px 14px; }

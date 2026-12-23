@@ -85,7 +85,7 @@ function lead(said, done, has) {
   if (!has("website_get_handoff_state")) {
     const wantsFix = /fix|safe|change|smallest/i.test(said) && has("website_find_safe_settings");
     const name = wantsFix ? "website_find_safe_settings" : "website_compare_versions";
-    if (!has(name)) return say("Handoff Check compares FHIR Bulk Data client settings with versions 1.0.0, 3.0.0 and 4.0.0. Open its page to run a test.");
+    if (!has(name)) return say("ChartTransfer compares FHIR Bulk Data client settings with versions 1.0.0, 3.0.0 and 4.0.0. Open its page to run a test.");
     if (!done[name]) return call(name, versionIn(said) && !wantsFix ? { versions: [versionIn(said)] } : {});
     return trouble(done[name]) ? say(trouble(done[name])) : say(wantsFix ? fixWords(done[name].result) : compareWords(done[name].result));
   }

@@ -11,7 +11,7 @@ const [checkUrl, partnerUrl, skill] = ["check", "partner", "skill"].map((name) =
 if (!checkUrl || !partnerUrl || !skill) throw new Error("Give --check, --partner and --skill.");
 
 const SITES = {
-  check: { url: checkUrl, network: "handoff_check", front: "handoff_lead", brand: "Handoff Check", primary: "#17233b", peers: [new URL(partnerUrl).origin],
+  check: { url: checkUrl, network: "handoff_check", front: "handoff_lead", brand: "ChartTransfer", primary: "#17233b", peers: [new URL(partnerUrl).origin],
     description: "I check whether your Bulk Data client would lose records from another health plan without telling you.",
     tools: ["get_handoff_state", "compare_versions", "find_safe_settings", "challenge_plan", "set_partner_version", "set_client_settings", "run_handoff_test", "submit_for_review"] },
   partner: { url: partnerUrl, network: "harborstone_exchange_desk", front: "harborstone_exchange_desk", brand: "Harborstone exchange desk", primary: "#155e56", peers: [],

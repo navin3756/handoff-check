@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Handoff Check</title>
+  <title>ChartTransfer: test health record transfers between plans</title>
   <meta name="description" content="Finds where a plan-to-plan health data export loses records without an error, before a real member's records depend on it.">
   <link rel="agent-manifest" href="agent-manifest.json">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -14,8 +14,8 @@
 <body>
   <a class="skip" href="#assistant">Skip to the assistant</a>
   <header class="top">
-    <p class="mark">Handoff Check</p>
-    <p class="tag">Made-up records only</p>
+    <p class="mark"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="25" rx="4" fill="#fff"/><rect x="11" y="2" width="10" height="5" rx="2" fill="#a9c4ea"/><path d="M10 12h12M10 23h12" stroke="#1f5fbf" stroke-width="2.6" stroke-linecap="round"/><path d="M10 17.5h12" stroke="#6a3fa0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 4.5"/></svg>ChartTransfer</p>
+    <p class="tag">Tests health record transfers between health plans. Made-up records only.</p>
     <div class="roles" role="group" aria-label="View the page as">
       <button type="button" data-role="team" aria-pressed="true">Data team</button>
       <button type="button" data-role="reviewer" aria-pressed="false">Reviewer</button>
@@ -24,7 +24,7 @@
 
   <main>
     <div class="intro">
-      <h1>The export says it's complete. What did it leave out?</h1>
+      <h1>Your health records moved. What got left behind?</h1>
       <p>When someone changes health plans, the old plan sends their records to the new one. If the two plans run different versions of HL7's Bulk Data standard, records can go missing with no error.</p>
     </div>
 
@@ -32,7 +32,7 @@
       <div class="work">
         <section class="result" aria-labelledby="result-title">
           <div class="bar">
-            <h2 id="result-title">Test handoff</h2>
+            <h2 id="result-title">Test record transfer</h2>
             <label class="partner">Old plan runs
               <select id="partner-version"></select>
             </label>
@@ -70,7 +70,7 @@
       </div>
 
       <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
-        <h2 id="assistant-heading">Ask the handoff assistant</h2>
+        <h2 id="assistant-heading">Ask the ChartTransfer agent</h2>
         <div class="tries" id="tries" aria-label="Questions to try"></div>
         <p id="assistant-status" role="status">Connecting the assistant. If this message stays, it could not load, and the page still works without it.</p>
         <div id="agent-app">
