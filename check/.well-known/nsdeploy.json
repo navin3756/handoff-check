@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "handoff_check",
+      "front_man": "handoff_lead",
+      "aliases": [
+        "handoff_check",
+        "handoff_lead"
+      ],
+      "url": "handoff_check"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

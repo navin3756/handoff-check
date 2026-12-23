@@ -1,0 +1,89 @@
+{
+  "brand": "Handoff Check",
+  "networks": [
+    {
+      "name": "handoff_check",
+      "front_man": "handoff_lead",
+      "hocon": "./handoff_check.network.json",
+      "description": "I check whether your Bulk Data client would lose records from another health plan without telling you.",
+      "tags": [
+        "healthcare",
+        "fhir",
+        "interoperability"
+      ],
+      "sample_queries": [
+        "Ask Harborstone what they run, then test our client",
+        "What's the smallest fix that works with every version?",
+        "What does version 4.0.0 change about Provenance?",
+        "Argue against signing off on this",
+        "Send this setup for review",
+        "Can you approve this setup for me?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://handoff-check.vercel.app/api/v1",
+    "publisher_funded": true,
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://handoff-check-harborstone.vercel.app"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the partner sites in allowed_peers, after the visitor agrees, plus page-local actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "handoff_check",
+    "front_man": "handoff_lead",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#17233b"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "handoff_check",
+        "front_man": "handoff_lead",
+        "aliases": [
+          "handoff_check",
+          "handoff_lead"
+        ],
+        "url": "handoff_check"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_handoff_state",
+      "compare_versions",
+      "find_safe_settings",
+      "challenge_plan",
+      "set_partner_version",
+      "set_client_settings",
+      "run_handoff_test",
+      "submit_for_review"
+    ]
+  }
+}

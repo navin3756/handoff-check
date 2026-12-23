@@ -1,0 +1,29 @@
+# Runs the rule tests, then the contest's own conformance check on the published sites.
+name: check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test "tests/*.test.mjs"
+  live:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: git clone --depth 1 https://github.com/cognizant-ai-labs/agentic-web /tmp/agentic-web
+      - run: |
+          site=$(node -p "JSON.parse(require('fs').readFileSync('check/agent-manifest.json','utf8')).llm_router.base_url.replace('/api/v1','/')")
+          partner=$(node -p "JSON.parse(require('fs').readFileSync('partner/agent-manifest.json','utf8')).llm_router.base_url.replace('/api/v1','/')")
+          node /tmp/agentic-web/conformance/check_site.mjs "$site"
+          node /tmp/agentic-web/conformance/check_site.mjs "$partner"

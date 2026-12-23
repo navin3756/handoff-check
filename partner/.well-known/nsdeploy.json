@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "harborstone_exchange_desk",
+      "front_man": "harborstone_exchange_desk",
+      "aliases": [
+        "harborstone_exchange_desk"
+      ],
+      "url": "harborstone_exchange_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

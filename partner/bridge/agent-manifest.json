@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "harborstone_exchange_desk"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

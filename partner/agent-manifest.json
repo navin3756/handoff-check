@@ -1,0 +1,76 @@
+{
+  "brand": "Harborstone exchange desk",
+  "networks": [
+    {
+      "name": "harborstone_exchange_desk",
+      "front_man": "harborstone_exchange_desk",
+      "hocon": "./harborstone_exchange_desk.network.json",
+      "description": "I tell other health plans which Bulk Data version Harborstone runs and what its exports expect.",
+      "tags": [
+        "healthcare",
+        "fhir",
+        "interoperability"
+      ],
+      "sample_queries": [
+        "Which Bulk Data version do you run?",
+        "Will you send Provenance if we don't ask for it?",
+        "Can you send me a member's records?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://handoff-check-harborstone.vercel.app/api/v1",
+    "publisher_funded": true,
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "harborstone_exchange_desk",
+    "front_man": "harborstone_exchange_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#155e56"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "harborstone_exchange_desk",
+        "front_man": "harborstone_exchange_desk",
+        "aliases": [
+          "harborstone_exchange_desk"
+        ],
+        "url": "harborstone_exchange_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_exchange_profile"
+    ]
+  }
+}
