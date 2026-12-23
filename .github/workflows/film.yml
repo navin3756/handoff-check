@@ -1,0 +1,15 @@
+name: film
+on: { push: { branches: [film] } }
+permissions: { contents: write }
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save --silent puppeteer-core && node film.mjs | tee film.log && mkdir -p out && cp film.log out/
+      - run: |
+          git config user.name film && git config user.email film@users.noreply.github.com
+          git checkout -q --orphan film-out && git rm -rfq --cached . && git add -f out && git commit -qm frames && git push -f origin HEAD:refs/film/out
